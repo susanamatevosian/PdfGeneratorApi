@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EvoHtmlToPdf_NetCore_Client" Version="12.0.0" />
+    <PackageReference Include="EvoPdf" Version="12.0.0" />
+    <PackageReference Include="EvoPdf.Client" Version="12.0.0" />
+    <PackageReference Include="EvoPdf.HtmlToPdf.NetCore" Version="12.0.2" />
+    <PackageReference Include="EvoPdf.PdfToHtml" Version="10.0.0" />
+    <PackageReference Include="EvoPdf.PdfToHtml.NetCore" Version="10.0.0" />
+    <PackageReference Include="EvoPdf.PdfToHtml.x64" Version="10.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.10" />
+  </ItemGroup>
+
+</Project>
